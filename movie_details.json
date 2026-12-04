@@ -1766,5 +1766,21 @@
     "description": "Netflixで2027年12月23日から配信。",
     "copyright": "「ビリーと魔法のはじまり」© 2026 Disney Enterprises, Inc. All Rights Reserved.",
     "runtime_minutes": null
+  },
+  "ガールズ＆パンツァー　最終章　第5話": {
+    "official_url": "https://girls-und-panzer-finale.jp/",
+    "eigacom_url": "https://eiga.com/movie/105083/",
+    "poster_url": "https://media.eiga.com/images/movie/105083/photo/d8a752878659d57b/640.jpg",
+    "release_date": "2026-10-09",
+    "release_date_formatted": "10月09日(金) 公開",
+    "director": "水島努",
+    "cast": [
+      "渕上舞",
+      "茅野愛衣",
+      "尾崎真実"
+    ],
+    "description": "2012～13年にオリジナルテレビアニメとして放送され、その後に制作されたOVAや劇場版アニメ、スピンオフアニメも人気を集めている「ガールズ＆パンツァー」のOVA作品として2017年にスタートした「最終章」シリーズの第5話。「戦車道」が華道や茶道と並ぶ乙女のたしなみとされる世界を舞台に、戦車道に青春を懸ける個性豊かな女子高生たちの成長と絆を描く。留年の危機に陥った河嶋桃がAO入試で大学に進学できるよう、彼女を隊長に据えて冬の高校戦車道全国大会「冬季無限軌道杯」に挑むことになった大洗女子学園。激闘の準決勝を制し決勝戦へと進出した彼女たちの最後の対戦相手は、ダージリン率いる聖グロリアーナ女学院に決定した。聖グロリアーナ女学院の隊列には、西住みほとの再戦を望み編入した島田愛里寿の姿もあった。それぞれの譲れない想いを胸に、互いの誇りを懸けた決勝戦が幕を開ける。これまでのシリーズに引き続き、「Another」「侵略！イカ娘」の水島努が監督、「けいおん！」の吉田玲子が脚本、「ストライクウィッチーズ」の島田フミカネがキャラクター原案を担当。",
+    "copyright": "©GIRLS und PANZER Finale Projekt",
+    "runtime_minutes": 55
   }
 }
