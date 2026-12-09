@@ -1185,14 +1185,14 @@
   "阪神タイガース THE OFFICIAL MOVIE 2026 熱覇の記憶": {
     "official_url": "https://tigersofficialmovie.toho-movie.jp/",
     "eigacom_url": "https://eiga.com/movie/107373/",
-    "poster_url": "https://media.eiga.com/images/movie/107373/photo/d6b46758d34b7547/640.jpg",
+    "poster_url": "https://media.eiga.com/images/movie/107373/photo/fe577219d9a97be3/640.jpg",
     "release_date": "2026-12-18",
     "release_date_formatted": "12月18日(金) 公開",
     "director": "今村圭介",
     "cast": [],
-    "description": "2026年製作／日本配給：TOHO NEXT劇場公開日：2026年12月18日",
+    "description": "プロ野球球団・阪神タイガースの2026年シーズンに密着し、球団史上初（2リーグ制となった1950年以降）のセ・リーグ連覇を達成するまでの道のりを記録したドキュメンタリー。2025年シーズンでは、就任1年目の藤川球児監督のもと快進撃を続け、2リーグ制以降で史上最速となるリーグ優勝を果たした阪神タイガース。続く2026年シーズンは、球団史上初の連覇への願いを込めた「熱覇（ねっぱ）」というスローガンを掲げてスタートするが、その道のりは決して順風満帆とはいかなかった。タイトル争いをリードする選手の活躍や若手が台頭を見せる一方、主力選手の離脱やシーズン終盤の苦戦など、数々の困難がチームの前に立ちはだかる。本作では、試合映像や球団密着カメラがとらえた舞台裏の映像、さらにシーズン終了後の藤川監督や選手たちのインタビュー映像などを通し、知られざる連覇の裏側を描き出す。",
     "copyright": "©2026「阪神タイガース THE OFFICIAL MOVIE 2026」製作委員会",
-    "runtime_minutes": null
+    "runtime_minutes": 120
   },
   "フェイスレス": {
     "official_url": "https://faceless4k.jp/",
@@ -1706,5 +1706,37 @@
     "description": "バンダイナムコエンターテインメントが展開するメディアミックス作品「アイドルマスター SideM」のライブイベントとして、2025年10月に幕張、11月に大阪で開催された「315 Production presents F＠NTASTIC BATTLE FES Who goes first」の劇場版。これまでコンビネーションライブを通じて成長を続けてきた315プロダクションの男性アイドルたちが、今回のイベントでは本気のパフォーマンスでぶつかり合うバトルフェスに挑戦。「DRAMATIC STARS」「FRAME」「彩」「High×Joker」「神速一魂」「THE 虎牙道」「F-LAGS」「Legenders」の8ユニットがそれぞれの個性を全面に打ち出し、自分たちの持てる力を惜しみなく発揮したパフォーマンスで、ユニットの魅力を最大限にアピールする。総勢25人のアイドルたちによるパッションあふれるステージをスクリーンに再現し、会場の熱気を映画館によみがえらせる。",
     "copyright": "THE IDOLM@STER(TM)& (C)Bandai Namco Entertainment Inc.",
     "runtime_minutes": 65
+  },
+  "NORMAL／ノーマル": {
+    "official_url": "https://movies.kadokawa.co.jp/normalmovie/",
+    "eigacom_url": "https://eiga.com/movie/106060/",
+    "poster_url": "https://media.eiga.com/images/movie/106060/photo/c83f49f76cd4f02f/640.jpg",
+    "release_date": "2026-12-11",
+    "release_date_formatted": "12月11日(金) 公開",
+    "director": "ベン・ウィートリー",
+    "cast": [
+      "ボブ・オデンカーク",
+      "ヘンリー・ウィンクラー",
+      "レナ・ヘディ"
+    ],
+    "description": "「Mr.ノーバディ」の主演俳優ボブ・オデンカークと脚本家デレク・コルスタッドが再タッグを組んだバイオレンスアクション。アメリカの平和な田舎町を舞台に、町の秘密を知ったことで町民全員から命を狙われた臨時保安官の死闘を描き出す。深い雪に包まれたミネソタ州の田舎町ノーマルに臨時保安官として赴任した中年男性ユリシーズは、優しい町民たちに囲まれて穏やかな日々を過ごしていた。そんなある日、町で銀行強盗が発生し、現場に駆けつけたユリシーズは町の重大な秘密を知ってしまう。すると町民たちの態度が一変し、全町民1890人が武器を手に彼に襲いかかる。絶体絶命の状況に追い込まれたユリシーズは、秘めていた戦闘能力を解き放ち壮絶な闘いに身を投じていく。ノーマルの町長役でテレビドラマ「バリー」のヘンリー・ウィンクラー、ユリシーズが心を許す孤独なバーテンダー役でテレビドラマ「ゲーム・オブ・スローンズ」のレナ・ヘディ、銀行強盗犯役で「レヴェナント 蘇えりし者」のブレンダン・フレッチャーが共演。監督は「フリー・ファイヤー」「MEG ザ・モンスターズ2」のベン・ウィートリー。主演のオデンカークと脚本のコルスタッドがともに原案・製作を手がけた。",
+    "copyright": "© 2025 Normal Films LLC. All Rights Reserved.",
+    "runtime_minutes": 91
+  },
+  "ガス人間第一号": {
+    "official_url": "",
+    "eigacom_url": "https://eiga.com/movie/35581/",
+    "poster_url": "https://media.eiga.com/images/movie/35581/photo/3707f43354a374b2/640.jpg",
+    "release_date": "1960-12-11",
+    "release_date_formatted": "12月11日(日) 公開",
+    "director": "本多猪四郎",
+    "cast": [
+      "三橋達也",
+      "佐多契子",
+      "土屋嘉男"
+    ],
+    "description": "「大空の野郎ども」の木村武の脚本を、「宇宙大戦争」の本多猪四郎が監督した空想怪奇映画。特技監督は円谷英二。撮影は「宇宙大戦争」の小泉一。",
+    "copyright": "「アベンジャーズ　ドゥームズデイ」© 2026 Marvel. All Rights Reserved.",
+    "runtime_minutes": 91
   }
 }
