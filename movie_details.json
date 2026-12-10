@@ -424,18 +424,6 @@
     "copyright": "© 2025 Skopia Film Sp. z o.o., RPC Good Boy Limited, Venatu Capital Ltd, Canal+ Polska S.A., TVN S.A., WFDiF, All Rights Reserved.",
     "runtime_minutes": 110
   },
-  "SEVENTEEN WORLD TOUR ʻNEW_ʼ": {
-    "official_url": "https://hybecinefest2026.jp/",
-    "eigacom_url": "https://eiga.com/movie/106950/",
-    "poster_url": "https://media.eiga.com/images/movie/106950/photo/a3d8295bcdaae261/640.jpg",
-    "release_date": "2026-11-27",
-    "release_date_formatted": "11月27日(金) 公開",
-    "director": "",
-    "cast": [],
-    "description": "韓国のボーイズグループ「SEVENTEEN（セブンティーン）」が2025年に実施したワールドツアー「NEW_」の模様を映像収録したライブフィルム。デビュー10周年を迎えたSEVENTEENが、新たなスタートへの決意を込めて敢行したワールドツアー「NEW_」。その圧倒的なステージ支配力とパワフルなパフォーマンスは、彼らの無限の可能性を改めて証明した。メンバーの多彩な魅力に満ちたステージを、映画館のスクリーンに大迫力でよみがえらせる。韓国のエンターテインメント企業「HYBE MUSIC GROUP」に所属するアーティストのライブフィルムなどを映画館で上映する企画「HYBE CINE FEST 2026」にて、2026年11月27日～12月10日に劇場上映。",
-    "copyright": "©PLEDIS Entertainment & HYBE & HYBE JAPAN. All Rights Reserved.",
-    "runtime_minutes": null
-  },
   "タコピーの原罪　ありがとう、また明日": {
     "official_url": "https://www.tbs.co.jp/anime/takopi_project/",
     "eigacom_url": "https://eiga.com/movie/106246/",
@@ -611,22 +599,6 @@
     "description": "アメリカのパンクロックバンド「NOFX（ノーエフエックス）」の結成から引退、現在までを追った音楽ドキュメンタリー。1983年にカリフォルニアで結成され、1990年代に世界を席巻した“メロコア（メロディック・ハードコア）”ブームの中心的存在となったバンド・NOFX。メジャーと権力を徹底的に排除したDIY精神で若者たちから圧倒的な支持を集め、2024年10月にラストライブを敢行するまで約40年にわたり活動を続けた。その一方で、リードボーカル兼ベースを担当するファット・マイクはパンクレーベル「FAT WRECK CHORDS」を主宰し、数多くの人気バンドを輩出した。本作では、破天荒すぎるバンドの歴史や、これまで語られることのなかったメンバーの健康問題、バンド内部の対立と軋轢、そしてラストツアーを完遂するまでの道のりに密着。メンバーのみならず、バンド仲間や関係者の証言も盛り込みながら、バンドの成功と失敗のすべてを赤裸々に映し出す。監督は、犯罪や文化を題材にしたドキュメンタリー作品を手がけてきた映像作家ジェームズ・バディ・デイ。製作・音楽をファット・マイクが自ら担い、製作総指揮にはメンバー4人が名を連ねた。",
     "copyright": "© 2026 NOFX LLC.",
     "runtime_minutes": 126
-  },
-  "ペルマフロスト": {
-    "official_url": "https://www.netflix.com/title/81907559",
-    "eigacom_url": "https://eiga.com/movie/107397/",
-    "poster_url": "https://occ-0-3012-1007.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbcLNfGsyhSgtlv4aeNgRPafx-o1BfLpqippEeo-P0tyOyZ0FE1Uj3V2V0BBKuFNdwnOtW5b1UG2qnOBbgzCZybpOdmvsbD4GAcy.jpg?r=b3c",
-    "release_date": "2026-11-03",
-    "release_date_formatted": "11月03日(火) 公開",
-    "director": "パトリック・エークルンド",
-    "cast": [
-      "ビョルン・グスタフソン",
-      "アリエット・オパイム",
-      "マリー・リチャードソン"
-    ],
-    "description": "Netflixで2026年12月10日から配信。",
-    "copyright": "「ビリーと魔法のはじまり」© 2026 Disney Enterprises, Inc. All Rights Reserved.",
-    "runtime_minutes": 105
   },
   "劇場版　薬屋のひとりごと　亡妃の秘宝": {
     "official_url": "https://kusuriyanohitorigoto.jp/movie/",
@@ -1738,5 +1710,37 @@
     "description": "「大空の野郎ども」の木村武の脚本を、「宇宙大戦争」の本多猪四郎が監督した空想怪奇映画。特技監督は円谷英二。撮影は「宇宙大戦争」の小泉一。",
     "copyright": "「アベンジャーズ　ドゥームズデイ」© 2026 Marvel. All Rights Reserved.",
     "runtime_minutes": 91
+  },
+  "イン・ユア・ブラッド《簠簋内伝》": {
+    "official_url": "https://inyourblood.net/",
+    "eigacom_url": "https://eiga.com/movie/107581/",
+    "poster_url": "https://inyourblood.net/media/og/in-your-blood-og-cover.jpg",
+    "release_date": "2026-12-18",
+    "release_date_formatted": "12月18日(金) 公開",
+    "director": "宇山ジュリアン",
+    "cast": [
+      "寺林弘達",
+      "伊達直斗",
+      "山本圭壱"
+    ],
+    "description": "2026年製作／109分／G／日本劇場公開日：2026年12月18日",
+    "copyright": "© 2026 ZaWaZ, Inc. All rights reserved.",
+    "runtime_minutes": 109
+  },
+  "ヒプノシスマイク Division Rap Battle": {
+    "official_url": "",
+    "eigacom_url": "https://eiga.com/movie/102843/",
+    "poster_url": "https://media.eiga.com/images/movie/102843/photo/ea3a561c0e14a7df/640.jpg",
+    "release_date": "2025-02-21",
+    "release_date_formatted": "02月21日(金) 公開",
+    "director": "辻本貴則",
+    "cast": [
+      "木村昴",
+      "石谷春貴",
+      "天﨑滉平"
+    ],
+    "description": "2017年9月に始動し、音声ドラマをはじめコミック、ゲームアプリ、舞台、アニメなどさまざまなメディアミックスで人気を集める音楽原作キャラクターラッププロジェクト「ヒプノシスマイク」をアニメ映画化。「イケブクロ・ディビジョン」「ヨコハマ・ディビジョン」「シブヤ・ディビジョン」「シンジュク・ディビジョン」「オオサカ・ディビジョン」「ナゴヤ・ディビジョン」の6チームに所属する総勢18人のキャラクターが、熱いラップバトルを繰り広げる。劇場用映画としては日本初となる観客参加型の「インタラクティブ映画」で、スクリーン上で描かれるディビジョン・ラップバトルの勝敗が映画館内の観客の投票によって決まる。投票はスマホアプリを通じてリアルタイムで行われ、投票数の多かった選択肢に従ってストーリーが進行するため、上映回ごとに物語の展開や結末が変わる。監督は、特撮テレビドラマ「ウルトラマン」シリーズやCGアニメ映画「バイオハザード ヴェンデッタ」の辻本貴則。「シドニアの騎士」シリーズなどのポリゴン・ピクチュアズがアニメーション制作を担当。",
+    "copyright": "(C)ヒプノシスマイク -Division Rap Battle- Movie",
+    "runtime_minutes": 100
   }
 }
