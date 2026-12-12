@@ -591,44 +591,6 @@
     "copyright": "©東映・日本テレビ・セントラル･アーツ・キティ･フィルム",
     "runtime_minutes": 104
   },
-  "キセキの第九": {
-    "official_url": "https://daiku-movie.com/",
-    "eigacom_url": "https://eiga.com/movie/106814/",
-    "poster_url": "https://media.eiga.com/images/movie/106814/photo/76d9668a814541ca/640.jpg",
-    "release_date": "2026-12-12",
-    "release_date_formatted": "12月12日(土) 公開",
-    "director": "臼井賢一郎",
-    "cast": [
-      "佐渡裕"
-    ],
-    "description": "2026年製作／115分／G／日本配給：太秦劇場公開日：2026年12月12日",
-    "copyright": "©KBC九州朝日放送",
-    "runtime_minutes": 115
-  },
-  "知らない顔　隅田川にて": {
-    "official_url": "",
-    "eigacom_url": "https://eiga.com/movie/107462/",
-    "poster_url": "https://media.eiga.com/images/movie/107462/photo/f2455182730909f9/640.jpg",
-    "release_date": "2026-12-12",
-    "release_date_formatted": "12月12日(土) 公開",
-    "director": "草野なつか",
-    "cast": [],
-    "description": "2026年製作／日本劇場公開日：2026年12月12日",
-    "copyright": "「ビリーと魔法のはじまり」© 2026 Disney Enterprises, Inc. All Rights Reserved.",
-    "runtime_minutes": null
-  },
-  "走馬灯": {
-    "official_url": "https://www.soumatou.jp/",
-    "eigacom_url": "https://eiga.com/movie/106822/",
-    "poster_url": "https://media.eiga.com/images/movie/106822/photo/955f9a42117171af/640.jpg",
-    "release_date": "2026-12-12",
-    "release_date_formatted": "12月12日(土) 公開",
-    "director": "松井至",
-    "cast": [],
-    "description": "2026年製作／113分／日本配給：走馬灯上映委員会劇場公開日：2026年12月12日",
-    "copyright": "© Itaru Matsui",
-    "runtime_minutes": 113
-  },
   "シークレッツ": {
     "official_url": "",
     "eigacom_url": "https://eiga.com/movie/107265/",
@@ -642,7 +604,7 @@
       "シェニア・シナモン"
     ],
     "description": "Netflixで2026年12月13日から配信。",
-    "copyright": "「NORMAL ノーマル」© 2025 Normal Films LLC. All Rights Reserved.",
+    "copyright": "「人生を変えたコント」©2026 映画「人生を変えたコント」製作委員会",
     "runtime_minutes": 130
   },
   "5 嵐という時間": {
@@ -1191,7 +1153,7 @@
       "イドリス・エルバ"
     ],
     "description": "Netflixで2026年12月26日から配信。",
-    "copyright": "「NORMAL ノーマル」© 2025 Normal Films LLC. All Rights Reserved.",
+    "copyright": "「人生を変えたコント」©2026 映画「人生を変えたコント」製作委員会",
     "runtime_minutes": null
   },
   "アベンジャーズ　エンドゲーム　アンコール": {
@@ -1343,7 +1305,7 @@
       "オータム・アイビー"
     ],
     "description": "自我を持ったメリーゴーラウンドのユニコーンの木馬デュークが人間たちを血祭りにあげるスプラッターホラーコメディ「地獄の木馬」シリーズの第3作。遊園地を脱走した木馬のデュークは、息子に恵まれ、つかの間の幸せを手にしていた。しかし、デュークの命を狙う新たな刺客「ウサギ」が現れ、かつてデュークに殺されかけたピザ屋のジョーも復讐のために立ちはだかる。デュークは息子と自由を守るため、戦いに身を投じる。シリーズを通して監督・脚本を手がけるスティーブ・ルジンスキーが、ジョー役で出演も兼ねている。",
-    "copyright": "「NORMAL ノーマル」© 2025 Normal Films LLC. All Rights Reserved.",
+    "copyright": "「人生を変えたコント」©2026 映画「人生を変えたコント」製作委員会",
     "runtime_minutes": 69
   }
 }
