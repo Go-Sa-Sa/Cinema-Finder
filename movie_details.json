@@ -1129,15 +1129,15 @@
     "official_url": "",
     "eigacom_url": "https://eiga.com/movie/107448/",
     "poster_url": "",
-    "release_date": "2026-11-03",
-    "release_date_formatted": "11月03日(火) 公開",
+    "release_date": "2026-12-04",
+    "release_date_formatted": "12月04日(金) 公開",
     "director": "アシュリー・フランシス＝ロイ",
     "cast": [
       "チャールズ3世",
       "イドリス・エルバ"
     ],
     "description": "Netflixで2026年12月26日から配信。",
-    "copyright": "「人生を変えたコント」©2026 映画「人生を変えたコント」製作委員会",
+    "copyright": "「デューン　砂の惑星 PART3」© 2026 Warner Bros. Entertainment Inc. and Legendary. All rights reserved.",
     "runtime_minutes": null
   },
   "アベンジャーズ　エンドゲーム　アンコール": {
@@ -1275,5 +1275,17 @@
     "description": "2017年9月に始動し、音声ドラマをはじめコミック、ゲームアプリ、舞台、アニメなどさまざまなメディアミックスで人気を集める音楽原作キャラクターラッププロジェクト「ヒプノシスマイク」をアニメ映画化。「イケブクロ・ディビジョン」「ヨコハマ・ディビジョン」「シブヤ・ディビジョン」「シンジュク・ディビジョン」「オオサカ・ディビジョン」「ナゴヤ・ディビジョン」の6チームに所属する総勢18人のキャラクターが、熱いラップバトルを繰り広げる。劇場用映画としては日本初となる観客参加型の「インタラクティブ映画」で、スクリーン上で描かれるディビジョン・ラップバトルの勝敗が映画館内の観客の投票によって決まる。投票はスマホアプリを通じてリアルタイムで行われ、投票数の多かった選択肢に従ってストーリーが進行するため、上映回ごとに物語の展開や結末が変わる。監督は、特撮テレビドラマ「ウルトラマン」シリーズやCGアニメ映画「バイオハザード ヴェンデッタ」の辻本貴則。「シドニアの騎士」シリーズなどのポリゴン・ピクチュアズがアニメーション制作を担当。",
     "copyright": "(C)ヒプノシスマイク -Division Rap Battle- Movie",
     "runtime_minutes": 100
+  },
+  "『魔法の姉妹ルルットリリィ』ファイナル・ステージ最速上映会ライブビューイング": {
+    "official_url": "",
+    "eigacom_url": "",
+    "poster_url": "https://media.eiga.com/images/movie/105646/photo/8eb6e420c390780f/640.jpg",
+    "release_date": "",
+    "release_date_formatted": "",
+    "director": "",
+    "cast": [],
+    "description": "",
+    "copyright": "",
+    "runtime_minutes": null
   }
 }
