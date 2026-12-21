@@ -370,7 +370,7 @@
   "アベンジャーズ　ドゥームズデイ": {
     "official_url": "https://marvel.disney.co.jp/movie/avengers-doomsday",
     "eigacom_url": "https://eiga.com/movie/97593/",
-    "poster_url": "https://media.eiga.com/images/movie/97593/photo/23c01029bee086e4/640.jpg",
+    "poster_url": "https://media.eiga.com/images/movie/97593/photo/69263062be3d939f/640.jpg",
     "release_date": "2026-12-18",
     "release_date_formatted": "12月18日(金) 公開",
     "director": "アンソニー・ルッソ",
@@ -381,7 +381,7 @@
     ],
     "description": "マーベルコミックのヒーローたちが同一世界観で活躍する「マーベル・シネマティック・ユニバース（MCU）」の中核となるメガヒットシリーズ「アベンジャーズ」の第5作で、2019年製作の映画「アベンジャーズ エンドゲーム」の続編。平和を取り戻したはずの世界に、圧倒的な力を誇るヴィラン、ドクター・ドゥームが現れる。迫りくる滅亡の日を前に集結したヒーローたちは、世界の命運をかけた戦いに身を投じていく。アベンジャーズの中心人物の1人である雷神ソーをはじめ、初代キャプテン・アメリカのスティーブ・ロジャース、スティーブから“キャプテン・アメリカ”を受け継いだサム・ウィルソンらが再登場するほか、「アベンジャーズ」シリーズに初登場となるファンタスティック4、サンダーボルツ*ことニュー・アベンジャーズ、「X-MEN」シリーズのプロフェッサーXやマグニートーら、数々の物語を彩ってきたヒーローたちが一堂に集結する。これまでのシリーズでアイアンマン／トニー・スタークを演じてきたロバート・ダウニー・Jr.が、アベンジャーズ史上最大の脅威となるヴィラン、ドクター・ドゥーム役で出演。日本語吹替版では、長年にわたりダウニー・Jr.の吹替声優を務めてきた故・藤原啓治に代わり、森川智之がドクター・ドゥーム役を担当。前作に引き続き、アンソニー＆ジョー・ルッソ兄弟が監督を務めた。",
     "copyright": "© 2026 Marvel. All Rights Reserved.",
-    "runtime_minutes": null
+    "runtime_minutes": 150
   },
   "デューン　砂の惑星 PART3": {
     "official_url": "https://dune-movie-3.jp/",
@@ -430,18 +430,6 @@
     "description": "「アクエリアス」「バクラウ 地図から消された村」で高い評価を受けるブラジルのクレベール・メンドンサ・フィリオ監督が、自身の故郷でもあるブラジルの都市レシフェを舞台に、1970年代の軍事政権下、息子との再会を願って故郷に舞い戻った男の姿を描いたクライムスリラー。1977年、軍事政権下のブラジル。逃亡中の身であるテクノロジー専門家のマルセロは、カーニバルの喧騒に紛れてレシフェの街に舞い戻る。抑圧されたわずかな自由にすがる人々と猜疑心が渦巻くこの国で、ある目的を果たそうとするマルセロだったが、レシフェの街もまた、彼が思い描いていた安全な避難場所とはほど遠いところであることに気づく。主演は「シビル・ウォー アメリカ最後の日」やNetflixシリーズ「ナルコス」で知られるワグネル・モウラ。2025年・第78回カンヌ国際映画祭コンペティション部門で、監督賞および男優賞を受賞。さらに独立賞である国際批評家連盟賞、AFCAE賞（フランス・アート・シアター協会賞）も受賞し、同年のカンヌで最多受賞作品となった。第83回ゴールデングローブ賞でも、最優秀非英語映画賞およびドラマ部門の主演男優賞を受賞し、第98回アカデミー賞では作品賞、主演男優賞、国際長編映画賞、キャスティング賞の4部門にノミネートされた。",
     "copyright": "© 2025 CinemaScópio - MK Productions - One Two Films - Lemming Film - Arte France Cinéma",
     "runtime_minutes": 160
-  },
-  "Untold 奇跡の逆転、ジャイアンツビクトリー": {
-    "official_url": "https://www.netflix.com/title/81915890",
-    "eigacom_url": "https://eiga.com/movie/107400/",
-    "poster_url": "https://occ-0-3012-1007.1.nflxso.net/dnm/api/v6/49fe-tX-KLvZWnfwQODtx3bCpWU/AAAABetQ05HSSmikv5jkhFTawEHuDhxxOKWe9VHT0-UaZzgfzjcPKQ_PL7t8lKv5ILdrygtmygLL.jpg",
-    "release_date": "2026-11-03",
-    "release_date_formatted": "11月03日(火) 公開",
-    "director": "",
-    "cast": [],
-    "description": "Netflixで2026年12月21日から配信。",
-    "copyright": "「ビリーと魔法のはじまり」© 2026 Disney Enterprises, Inc. All Rights Reserved.",
-    "runtime_minutes": null
   },
   "SUKIYAKI 上を向いて歩こう": {
     "official_url": "https://sukiyaki.toho-movie.jp/",
@@ -807,18 +795,6 @@
     "description": "「大空の野郎ども」の木村武の脚本を、「宇宙大戦争」の本多猪四郎が監督した空想怪奇映画。特技監督は円谷英二。撮影は「宇宙大戦争」の小泉一。",
     "copyright": "「アベンジャーズ　ドゥームズデイ」© 2026 Marvel. All Rights Reserved.",
     "runtime_minutes": 91
-  },
-  "『魔法の姉妹ルルットリリィ』ファイナル・ステージ最速上映会ライブビューイング": {
-    "official_url": "",
-    "eigacom_url": "",
-    "poster_url": "https://media.eiga.com/images/movie/105646/photo/8eb6e420c390780f/640.jpg",
-    "release_date": "",
-    "release_date_formatted": "",
-    "director": "",
-    "cast": [],
-    "description": "",
-    "copyright": "",
-    "runtime_minutes": null
   },
   "さよなら銀河鉄道999 アンドロメダ終着駅": {
     "official_url": "",
