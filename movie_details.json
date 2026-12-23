@@ -736,22 +736,6 @@
     "copyright": "「デューン　砂の惑星 PART3」© 2026 Warner Bros. Entertainment Inc. and Legendary. All rights reserved.",
     "runtime_minutes": 67
   },
-  "ゼムスタ　私たちの倍返し": {
-    "official_url": "https://www.netflix.com/title/81906268",
-    "eigacom_url": "https://eiga.com/movie/107486/",
-    "poster_url": "https://occ-0-2433-2705.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABcHtGwdT1BiH5Y8MxSh4xjzmhm3O16-wZ2-H0nMG0qctM-1kgfmOKgV_NKQ7UxOkVav7pDPYPvrnSZ1dXACggR9PI5IU1vss1Gwb.jpg?r=383",
-    "release_date": "2026-12-23",
-    "release_date_formatted": "12月23日(水) 公開",
-    "director": "カリナ・アラブルジンスカ",
-    "cast": [
-      "イザベラ・クナ",
-      "バネッサ・アレクサンダー",
-      "ミハウ・ジェブロフスキー"
-    ],
-    "description": "Netflixで2027年12月23日から配信。",
-    "copyright": "「ビリーと魔法のはじまり」© 2026 Disney Enterprises, Inc. All Rights Reserved.",
-    "runtime_minutes": null
-  },
   "ガールズ＆パンツァー　最終章　第5話": {
     "official_url": "https://girls-und-panzer-finale.jp/",
     "eigacom_url": "https://eiga.com/movie/105083/",
@@ -799,5 +783,33 @@
     "description": "松本零士のSF漫画を原作とする1979年公開の劇場用長編アニメーション「銀河鉄道999」の続編。地球に帰還し機械人間と戦う日々を送っていた鉄郎は、メーテルからのメッセージを受け再び999号に乗り込む。最初の停車駅ラーメタル星でミャウダーという若者と出会った鉄郎は、メーテルが機械帝国の女王プロメシュームの跡を継いだという信じがたい噂を聞く。やがて鉄郎はメーテルと再会を果たすが、メーテルはなぜか鉄郎に999号を降りるよう勧める。黒騎士との戦いや幽霊列車との遭遇を経て、999号は終着駅の惑星大アンドロメダにたどり着くが……。劇場版第1作に続き、松本零士作品の人気キャラクターであるキャプテン・ハーロックやクイーン・エメラルダスも登場。",
     "copyright": "(C)松本零士／零時社・東映アニメーション",
     "runtime_minutes": 130
+  },
+  "レ・ミゼラブル（2012）": {
+    "official_url": "",
+    "eigacom_url": "https://eiga.com/movie/77186/",
+    "poster_url": "https://media.eiga.com/images/movie/77186/photo/b1abcfb595f91a71/640.jpg",
+    "release_date": "2024-12-27",
+    "release_date_formatted": "12月27日(金) 公開",
+    "director": "トム・フーパー",
+    "cast": [
+      "ヒュー・ジャックマン",
+      "ラッセル・クロウ",
+      "アン・ハサウェイ"
+    ],
+    "description": "ビクトル・ユーゴーの同名小説を原作に、世界43カ国で上演されて大ヒットを記録した名作ミュージカルを、ヒュー・ジャックマン、ラッセル・クロウ、アン・ハサウェイら豪華キャストで映画化。監督は「英国王のスピーチ」でアカデミー監督賞を受賞したトム・フーパー。舞台版プロデューサーのキャメロン・マッキントッシュも製作に名を連ねる。パンを盗んだ罪で19年間服役したジャン・バルジャンは、仮出獄後に再び盗みを働いてしまうが、罪を見逃してくれた司教に感銘を受けて改心する。やがて運命的な出会いを果たした女性ファンテーヌから愛娘コゼットを託されたバルジャンは、執念深いジャベール警部の追跡を逃れ、パリへ。バルジャンとコゼットは親子として暮らすが、やがて激動の時代の波に飲まれていく。第85回アカデミー賞でアン・ハサウェイが助演女優賞に輝いた。",
+    "copyright": "(C)2012,2023 UNIVERSAL STUDIOS",
+    "runtime_minutes": 158
+  },
+  "『ガールズ＆パンツァー 最終章』第1話～第5話 Re：一挙上映": {
+    "official_url": "",
+    "eigacom_url": "",
+    "poster_url": "https://media.eiga.com/images/movie/105083/photo/d8a752878659d57b/640.jpg",
+    "release_date": "",
+    "release_date_formatted": "",
+    "director": "",
+    "cast": [],
+    "description": "",
+    "copyright": "",
+    "runtime_minutes": null
   }
 }
