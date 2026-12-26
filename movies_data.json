@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 09:59:02",
+  "last_updated": "2026-12-26 09:45:45",
   "theaters": {
     "USシネマちはら台": {
       "name": "USシネマちはら台",
@@ -11,32 +11,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:30",
-                    "end": "12:10",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "12:35",
-                    "end": "15:15",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "15:40",
-                    "end": "18:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:05",
-                    "end": "19:45",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:10",
-                    "end": "22:50"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:30",
@@ -200,32 +174,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:10",
-                    "end": "11:25",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "11:50",
-                    "end": "14:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "15:00",
-                    "end": "17:15",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:50",
-                    "end": "20:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:30",
-                    "end": "22:45"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:10",
@@ -389,17 +337,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "15:10",
-                    "end": "17:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:50",
-                    "end": "23:00"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "15:10",
@@ -466,17 +403,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "12:00",
-                    "end": "14:10",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:45",
-                    "end": "19:55"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "12:00",
@@ -548,17 +474,6 @@
             {
               "format": "4D3D吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:00",
-                    "end": "11:10",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:30",
-                    "end": "16:40"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:00",
@@ -637,17 +552,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "13:40",
-                    "end": "15:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:45",
-                    "end": "20:25"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "13:40",
@@ -726,22 +630,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "12:05",
-                    "end": "14:45",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:45",
-                    "end": "20:25",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:20",
-                    "end": "23:00"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "12:05",
@@ -823,17 +711,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:50",
-                    "end": "11:30",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:40",
-                    "end": "17:20"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:50",
@@ -905,17 +782,6 @@
             {
               "format": "4D吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:30",
-                    "end": "14:10",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:00",
-                    "end": "22:40"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:30",
@@ -989,32 +855,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:10",
-                    "end": "11:45",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "12:15",
-                    "end": "14:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:20",
-                    "end": "16:55",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:25",
-                    "end": "20:00",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:25",
-                    "end": "23:00"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:10",
@@ -1178,17 +1018,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:50",
-                    "end": "10:55",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:15",
-                    "end": "20:20"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:50",
@@ -1267,12 +1096,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "12:00",
-                    "end": "14:35"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "12:00",
@@ -1314,22 +1137,6 @@
             {
               "format": "IMAX字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:10",
-                    "end": "11:45",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:40",
-                    "end": "17:15",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:25",
-                    "end": "23:00"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:10",
@@ -1426,12 +1233,6 @@
             {
               "format": "4D吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "17:05",
-                    "end": "19:40"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "17:05",
@@ -1480,32 +1281,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:00",
-                    "end": "11:10",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "11:35",
-                    "end": "13:45",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:30",
-                    "end": "16:40",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:05",
-                    "end": "20:15",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:40",
-                    "end": "22:50"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:00",
@@ -1662,12 +1437,6 @@
             {
               "format": "IMAX",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "12:10",
-                    "end": "14:15"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "12:10",
@@ -1716,12 +1485,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:20",
-                    "end": "11:40"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:20",
@@ -1763,12 +1526,6 @@
             {
               "format": "IMAX",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "17:40",
-                    "end": "20:00"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "17:40",
@@ -1812,17 +1569,59 @@
           "official_url": "https://godzilla-minuszero.toho-movie.jp/"
         },
         {
+          "title": "お姉ちゃんの翠くん",
+          "schedules": [
+            {
+              "format": "2D",
+              "dates": {
+                "2026-12-26": [
+                  {
+                    "start": "20:50",
+                    "end": "22:50"
+                  }
+                ],
+                "2026-12-27": [
+                  {
+                    "start": "20:50",
+                    "end": "22:50"
+                  }
+                ],
+                "2026-12-28": [
+                  {
+                    "start": "20:50",
+                    "end": "22:50"
+                  }
+                ],
+                "2026-12-29": [
+                  {
+                    "start": "20:50",
+                    "end": "22:50"
+                  }
+                ],
+                "2026-12-30": [
+                  {
+                    "start": "20:50",
+                    "end": "22:50"
+                  }
+                ],
+                "2026-12-31": [
+                  {
+                    "start": "15:45",
+                    "end": "17:45"
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "https://eiga.com/movie/106273/",
+          "official_url": "https://movies.shochiku.co.jp/midorikun-movie/"
+        },
+        {
           "title": "ビリーと魔法のはじまり",
           "schedules": [
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:15",
-                    "end": "13:15"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:15",
@@ -1876,71 +1675,11 @@
           "official_url": "https://www.disney.co.jp/movie/billie"
         },
         {
-          "title": "お姉ちゃんの翠くん",
-          "schedules": [
-            {
-              "format": "2D",
-              "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "20:50",
-                    "end": "22:50"
-                  }
-                ],
-                "2026-12-26": [
-                  {
-                    "start": "20:50",
-                    "end": "22:50"
-                  }
-                ],
-                "2026-12-27": [
-                  {
-                    "start": "20:50",
-                    "end": "22:50"
-                  }
-                ],
-                "2026-12-28": [
-                  {
-                    "start": "20:50",
-                    "end": "22:50"
-                  }
-                ],
-                "2026-12-29": [
-                  {
-                    "start": "20:50",
-                    "end": "22:50"
-                  }
-                ],
-                "2026-12-30": [
-                  {
-                    "start": "20:50",
-                    "end": "22:50"
-                  }
-                ],
-                "2026-12-31": [
-                  {
-                    "start": "15:45",
-                    "end": "17:45"
-                  }
-                ]
-              }
-            }
-          ],
-          "eigacom_url": "https://eiga.com/movie/106273/",
-          "official_url": "https://movies.shochiku.co.jp/midorikun-movie/"
-        },
-        {
           "title": "ママがもうこの世界にいなくても　私の命の日記",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "15:45",
-                    "end": "17:55"
-                  }
-                ],
                 "2026-12-28": [
                   {
                     "start": "15:45",
@@ -1971,12 +1710,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "20:40",
-                    "end": "22:45"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "20:40",
@@ -2019,12 +1752,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "15:15",
-                    "end": "17:00"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "15:15",
@@ -2073,12 +1800,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:20",
-                    "end": "11:35"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:20",
@@ -2133,32 +1854,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:35",
-                    "end": "11:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "11:40",
-                    "end": "14:25",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:45",
-                    "end": "17:30",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:50",
-                    "end": "20:35",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:55",
-                    "end": "23:40"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:35",
@@ -2322,32 +2017,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:25",
-                    "end": "10:45",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "11:05",
-                    "end": "13:25",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "13:45",
-                    "end": "16:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "16:25",
-                    "end": "18:45",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "21:00",
-                    "end": "23:20"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:25",
@@ -2511,22 +2180,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "10:55",
-                    "end": "13:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "13:25",
-                    "end": "15:35",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "21:25",
-                    "end": "23:35"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "10:55",
@@ -2623,17 +2276,6 @@
             {
               "format": "ScreenX吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:40",
-                    "end": "10:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:25",
-                    "end": "19:35"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:40",
@@ -2712,17 +2354,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:45",
-                    "end": "13:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "16:10",
-                    "end": "17:45"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:45",
@@ -2801,17 +2432,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:10",
-                    "end": "12:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "19:00",
-                    "end": "20:40"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:10",
@@ -2890,12 +2510,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "19:00",
-                    "end": "20:45"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "19:00",
@@ -2944,22 +2558,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:45",
-                    "end": "11:30",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "13:05",
-                    "end": "15:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:05",
-                    "end": "20:50"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:45",
@@ -3036,27 +2634,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:50",
-                    "end": "14:35",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "15:00",
-                    "end": "17:45",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "15:40",
-                    "end": "18:25",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "21:10",
-                    "end": "23:55"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:50",
@@ -3173,17 +2750,6 @@
             {
               "format": "ScreenX吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "14:15",
-                    "end": "17:00",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:00",
-                    "end": "22:45"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "14:15",
@@ -3250,12 +2816,6 @@
             {
               "format": "ScreenXDolby Atmos字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:10",
-                    "end": "13:55"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:10",
@@ -3304,67 +2864,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:25",
-                    "end": "11:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "10:00",
-                    "end": "12:40",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "11:25",
-                    "end": "14:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "13:00",
-                    "end": "15:40",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "13:40",
-                    "end": "16:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:25",
-                    "end": "17:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "16:00",
-                    "end": "18:40",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "16:40",
-                    "end": "19:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:25",
-                    "end": "20:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:20",
-                    "end": "21:00",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:20",
-                    "end": "23:00",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "21:00",
-                    "end": "23:40"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:25",
@@ -3668,17 +3167,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:30",
-                    "end": "10:35",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "15:55",
-                    "end": "18:00"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:30",
@@ -3757,27 +3245,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:45",
-                    "end": "11:25",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "13:10",
-                    "end": "15:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:05",
-                    "end": "20:45",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "21:15",
-                    "end": "23:55"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:45",
@@ -3906,37 +3373,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:25",
-                    "end": "10:35",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "10:55",
-                    "end": "13:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "13:25",
-                    "end": "15:35",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "15:55",
-                    "end": "18:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:25",
-                    "end": "20:35",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:55",
-                    "end": "23:05"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:25",
@@ -4120,17 +3556,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:25",
-                    "end": "10:55",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "16:05",
-                    "end": "18:35"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:25",
@@ -4204,22 +3629,59 @@
           "official_url": "https://godzilla-minuszero.toho-movie.jp/"
         },
         {
+          "title": "お姉ちゃんの翠くん",
+          "schedules": [
+            {
+              "format": "2D",
+              "dates": {
+                "2026-12-26": [
+                  {
+                    "start": "08:35",
+                    "end": "10:40"
+                  }
+                ],
+                "2026-12-27": [
+                  {
+                    "start": "08:35",
+                    "end": "10:40"
+                  }
+                ],
+                "2026-12-28": [
+                  {
+                    "start": "08:35",
+                    "end": "10:40"
+                  }
+                ],
+                "2026-12-29": [
+                  {
+                    "start": "08:35",
+                    "end": "10:40"
+                  }
+                ],
+                "2026-12-30": [
+                  {
+                    "start": "08:35",
+                    "end": "10:40"
+                  }
+                ],
+                "2026-12-31": [
+                  {
+                    "start": "08:35",
+                    "end": "10:40"
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "https://eiga.com/movie/106273/",
+          "official_url": "https://movies.shochiku.co.jp/midorikun-movie/"
+        },
+        {
           "title": "ビリーと魔法のはじまり",
           "schedules": [
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:00",
-                    "end": "13:00",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "13:20",
-                    "end": "15:20"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:00",
@@ -4293,71 +3755,11 @@
           "official_url": "https://www.disney.co.jp/movie/billie"
         },
         {
-          "title": "お姉ちゃんの翠くん",
-          "schedules": [
-            {
-              "format": "2D",
-              "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:35",
-                    "end": "10:40"
-                  }
-                ],
-                "2026-12-26": [
-                  {
-                    "start": "08:35",
-                    "end": "10:40"
-                  }
-                ],
-                "2026-12-27": [
-                  {
-                    "start": "08:35",
-                    "end": "10:40"
-                  }
-                ],
-                "2026-12-28": [
-                  {
-                    "start": "08:35",
-                    "end": "10:40"
-                  }
-                ],
-                "2026-12-29": [
-                  {
-                    "start": "08:35",
-                    "end": "10:40"
-                  }
-                ],
-                "2026-12-30": [
-                  {
-                    "start": "08:35",
-                    "end": "10:40"
-                  }
-                ],
-                "2026-12-31": [
-                  {
-                    "start": "08:35",
-                    "end": "10:40"
-                  }
-                ]
-              }
-            }
-          ],
-          "eigacom_url": "https://eiga.com/movie/106273/",
-          "official_url": "https://movies.shochiku.co.jp/midorikun-movie/"
-        },
-        {
           "title": "ママがもうこの世界にいなくても　私の命の日記",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:30",
-                    "end": "10:45"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:30",
@@ -4401,42 +3803,6 @@
           "official_url": "https://www.mamaseka-movie.com/"
         },
         {
-          "title": "薔薇の鎖",
-          "schedules": [
-            {
-              "format": "2D",
-              "dates": {
-                "2026-12-28": [
-                  {
-                    "start": "13:40",
-                    "end": "15:10"
-                  }
-                ],
-                "2026-12-29": [
-                  {
-                    "start": "13:40",
-                    "end": "15:10"
-                  }
-                ],
-                "2026-12-30": [
-                  {
-                    "start": "19:25",
-                    "end": "20:55"
-                  }
-                ],
-                "2026-12-31": [
-                  {
-                    "start": "13:15",
-                    "end": "14:45"
-                  }
-                ]
-              }
-            }
-          ],
-          "eigacom_url": "https://eiga.com/movie/106459/",
-          "official_url": "https://www.nakachikapictures.com/baranokusari/"
-        },
-        {
           "title": "君の話",
           "schedules": [
             {
@@ -4473,71 +3839,11 @@
           "official_url": "https://movies.shochiku.co.jp/kimino-hanashi/"
         },
         {
-          "title": "NORMAL ノーマル",
-          "schedules": [
-            {
-              "format": "字幕",
-              "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "21:05",
-                    "end": "22:45"
-                  }
-                ],
-                "2026-12-26": [
-                  {
-                    "start": "21:05",
-                    "end": "22:45"
-                  }
-                ],
-                "2026-12-27": [
-                  {
-                    "start": "21:50",
-                    "end": "23:30"
-                  }
-                ],
-                "2026-12-28": [
-                  {
-                    "start": "21:05",
-                    "end": "22:45"
-                  }
-                ],
-                "2026-12-29": [
-                  {
-                    "start": "21:05",
-                    "end": "22:45"
-                  }
-                ],
-                "2026-12-30": [
-                  {
-                    "start": "21:05",
-                    "end": "22:45"
-                  }
-                ],
-                "2026-12-31": [
-                  {
-                    "start": "09:20",
-                    "end": "11:00"
-                  }
-                ]
-              }
-            }
-          ],
-          "eigacom_url": "https://eiga.com/movie/106060/",
-          "official_url": "https://movies.kadokawa.co.jp/normalmovie/"
-        },
-        {
           "title": "映画ちいかわ　人魚の島のひみつ",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:00",
-                    "end": "12:50"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:00",
@@ -4586,12 +3892,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "21:10",
-                    "end": "24:00"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "21:10",
@@ -4635,17 +3935,95 @@
           "official_url": "https://klockworx.com/movies/secretagent/"
         },
         {
+          "title": "NORMAL ノーマル",
+          "schedules": [
+            {
+              "format": "字幕",
+              "dates": {
+                "2026-12-26": [
+                  {
+                    "start": "21:05",
+                    "end": "22:45"
+                  }
+                ],
+                "2026-12-27": [
+                  {
+                    "start": "21:50",
+                    "end": "23:30"
+                  }
+                ],
+                "2026-12-28": [
+                  {
+                    "start": "21:05",
+                    "end": "22:45"
+                  }
+                ],
+                "2026-12-29": [
+                  {
+                    "start": "21:05",
+                    "end": "22:45"
+                  }
+                ],
+                "2026-12-30": [
+                  {
+                    "start": "21:05",
+                    "end": "22:45"
+                  }
+                ],
+                "2026-12-31": [
+                  {
+                    "start": "09:20",
+                    "end": "11:00"
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "https://eiga.com/movie/106060/",
+          "official_url": "https://movies.kadokawa.co.jp/normalmovie/"
+        },
+        {
+          "title": "薔薇の鎖",
+          "schedules": [
+            {
+              "format": "2D",
+              "dates": {
+                "2026-12-28": [
+                  {
+                    "start": "13:40",
+                    "end": "15:10"
+                  }
+                ],
+                "2026-12-29": [
+                  {
+                    "start": "13:40",
+                    "end": "15:10"
+                  }
+                ],
+                "2026-12-30": [
+                  {
+                    "start": "19:25",
+                    "end": "20:55"
+                  }
+                ],
+                "2026-12-31": [
+                  {
+                    "start": "13:15",
+                    "end": "14:45"
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "https://eiga.com/movie/106459/",
+          "official_url": "https://www.nakachikapictures.com/baranokusari/"
+        },
+        {
           "title": "魔法使いの夜",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "18:45",
-                    "end": "21:05"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "18:45",
@@ -4694,12 +4072,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "21:20",
-                    "end": "23:35"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "21:20",
@@ -4779,17 +4151,47 @@
           "official_url": "https://hitsuji-kemono-movie.jp/"
         },
         {
+          "title": "楽園追放　心のレゾナンス",
+          "schedules": [
+            {
+              "format": "2D",
+              "dates": {
+                "2026-12-28": [
+                  {
+                    "start": "19:00",
+                    "end": "21:20"
+                  }
+                ],
+                "2026-12-29": [
+                  {
+                    "start": "19:00",
+                    "end": "21:20"
+                  }
+                ],
+                "2026-12-30": [
+                  {
+                    "start": "21:00",
+                    "end": "23:20"
+                  }
+                ],
+                "2026-12-31": [
+                  {
+                    "start": "08:25",
+                    "end": "10:45"
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "https://eiga.com/movie/101149/",
+          "official_url": "https://rakuen-tsuiho-r.com"
+        },
+        {
           "title": "青春ブタ野郎はディアフレンドの夢を見ない",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "18:50",
-                    "end": "21:00"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "18:50",
@@ -4833,53 +4235,11 @@
           "official_url": "https://ao-buta.com/"
         },
         {
-          "title": "楽園追放　心のレゾナンス",
-          "schedules": [
-            {
-              "format": "2D",
-              "dates": {
-                "2026-12-28": [
-                  {
-                    "start": "19:00",
-                    "end": "21:20"
-                  }
-                ],
-                "2026-12-29": [
-                  {
-                    "start": "19:00",
-                    "end": "21:20"
-                  }
-                ],
-                "2026-12-30": [
-                  {
-                    "start": "21:00",
-                    "end": "23:20"
-                  }
-                ],
-                "2026-12-31": [
-                  {
-                    "start": "08:25",
-                    "end": "10:45"
-                  }
-                ]
-              }
-            }
-          ],
-          "eigacom_url": "https://eiga.com/movie/101149/",
-          "official_url": "https://rakuen-tsuiho-r.com"
-        },
-        {
           "title": "超宇宙刑事ギャバン インフィニティ VS ライヤ",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "19:35",
-                    "end": "20:55"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "19:35",
@@ -4934,32 +4294,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:35",
-                    "end": "12:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "12:20",
-                    "end": "15:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "13:05",
-                    "end": "15:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "16:35",
-                    "end": "19:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:00",
-                    "end": "22:45"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:35",
@@ -5128,32 +4462,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:30",
-                    "end": "11:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "12:15",
-                    "end": "14:35",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "15:00",
-                    "end": "17:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:45",
-                    "end": "20:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:30",
-                    "end": "22:50"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:30",
@@ -5312,12 +4620,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "18:00",
-                    "end": "20:15"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "18:00",
@@ -5359,27 +4661,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:45",
-                    "end": "12:00",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "12:30",
-                    "end": "14:45",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "15:15",
-                    "end": "17:30",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:40",
-                    "end": "22:55"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:45",
@@ -5513,12 +4794,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "13:25",
-                    "end": "15:30"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "13:25",
@@ -5567,17 +4842,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:05",
-                    "end": "10:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:40",
-                    "end": "20:25"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:05",
@@ -5656,17 +4920,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "15:20",
-                    "end": "18:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:05",
-                    "end": "22:50"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "15:20",
@@ -5738,22 +4991,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "10:00",
-                    "end": "12:45",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "13:20",
-                    "end": "16:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "16:40",
-                    "end": "19:25"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "10:00",
@@ -5862,42 +5099,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:00",
-                    "end": "11:45",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "11:15",
-                    "end": "14:00",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "12:10",
-                    "end": "14:55",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:25",
-                    "end": "17:10",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:35",
-                    "end": "20:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:10",
-                    "end": "22:55",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:45",
-                    "end": "23:30"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:00",
@@ -6126,17 +5327,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "12:40",
-                    "end": "14:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:35",
-                    "end": "20:45"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "12:40",
@@ -6210,17 +5400,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:10",
-                    "end": "11:55",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:50",
-                    "end": "23:35"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:10",
@@ -6292,12 +5471,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "15:25",
-                    "end": "18:10"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "15:25",
@@ -6346,32 +5519,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:15",
-                    "end": "11:30",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "12:00",
-                    "end": "14:15",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:50",
-                    "end": "17:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:35",
-                    "end": "19:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:20",
-                    "end": "22:35"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:15",
@@ -6535,22 +5682,35 @@
           "official_url": "https://kusuriyanohitorigoto.jp/movie/"
         },
         {
+          "title": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）",
+          "schedules": [
+            {
+              "format": "2D",
+              "dates": {
+                "2026-12-26": [
+                  {
+                    "start": "18:40",
+                    "end": "20:30"
+                  }
+                ],
+                "2026-12-27": [
+                  {
+                    "start": "18:40",
+                    "end": "20:30"
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "https://eiga.com/movie/106190/",
+          "official_url": "https://www.votoms-gh.com/"
+        },
+        {
           "title": "ゴジラ－0.0",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "15:50",
-                    "end": "18:15",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "21:05",
-                    "end": "23:30"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "15:50",
@@ -6624,28 +5784,40 @@
           "official_url": "https://godzilla-minuszero.toho-movie.jp/"
         },
         {
-          "title": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）",
+          "title": "お姉ちゃんの翠くん",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-26": [
+                "2026-12-28": [
                   {
-                    "start": "18:40",
-                    "end": "20:30"
+                    "start": "18:30",
+                    "end": "20:35"
                   }
                 ],
-                "2026-12-27": [
+                "2026-12-29": [
                   {
-                    "start": "18:40",
-                    "end": "20:30"
+                    "start": "18:30",
+                    "end": "20:35"
+                  }
+                ],
+                "2026-12-30": [
+                  {
+                    "start": "18:30",
+                    "end": "20:35"
+                  }
+                ],
+                "2026-12-31": [
+                  {
+                    "start": "18:30",
+                    "end": "20:35"
                   }
                 ]
               }
             }
           ],
-          "eigacom_url": "https://eiga.com/movie/106190/",
-          "official_url": "https://www.votoms-gh.com/"
+          "eigacom_url": "https://eiga.com/movie/106273/",
+          "official_url": "https://movies.shochiku.co.jp/midorikun-movie/"
         },
         {
           "title": "ビリーと魔法のはじまり",
@@ -6653,12 +5825,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:00",
-                    "end": "13:00"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:00",
@@ -6702,59 +5868,11 @@
           "official_url": "https://www.disney.co.jp/movie/billie"
         },
         {
-          "title": "お姉ちゃんの翠くん",
-          "schedules": [
-            {
-              "format": "2D",
-              "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "18:30",
-                    "end": "20:35"
-                  }
-                ],
-                "2026-12-28": [
-                  {
-                    "start": "18:30",
-                    "end": "20:35"
-                  }
-                ],
-                "2026-12-29": [
-                  {
-                    "start": "18:30",
-                    "end": "20:35"
-                  }
-                ],
-                "2026-12-30": [
-                  {
-                    "start": "18:30",
-                    "end": "20:35"
-                  }
-                ],
-                "2026-12-31": [
-                  {
-                    "start": "18:30",
-                    "end": "20:35"
-                  }
-                ]
-              }
-            }
-          ],
-          "eigacom_url": "https://eiga.com/movie/106273/",
-          "official_url": "https://movies.shochiku.co.jp/midorikun-movie/"
-        },
-        {
           "title": "ママがもうこの世界にいなくても　私の命の日記",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "21:00",
-                    "end": "23:15"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "21:00",
@@ -6774,83 +5892,11 @@
           "official_url": "https://www.mamaseka-movie.com/"
         },
         {
-          "title": "薔薇の鎖",
-          "schedules": [
-            {
-              "format": "2D",
-              "dates": {
-                "2026-12-26": [
-                  {
-                    "start": "09:05",
-                    "end": "10:40"
-                  }
-                ],
-                "2026-12-27": [
-                  {
-                    "start": "09:05",
-                    "end": "10:40"
-                  }
-                ]
-              }
-            }
-          ],
-          "eigacom_url": "https://eiga.com/movie/106459/",
-          "official_url": "https://www.nakachikapictures.com/baranokusari/"
-        },
-        {
-          "title": "NORMAL ノーマル",
-          "schedules": [
-            {
-              "format": "字幕",
-              "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:00",
-                    "end": "10:40"
-                  }
-                ],
-                "2026-12-28": [
-                  {
-                    "start": "09:00",
-                    "end": "10:40"
-                  }
-                ],
-                "2026-12-29": [
-                  {
-                    "start": "09:00",
-                    "end": "10:40"
-                  }
-                ],
-                "2026-12-30": [
-                  {
-                    "start": "09:00",
-                    "end": "10:40"
-                  }
-                ],
-                "2026-12-31": [
-                  {
-                    "start": "09:00",
-                    "end": "10:40"
-                  }
-                ]
-              }
-            }
-          ],
-          "eigacom_url": "https://eiga.com/movie/106060/",
-          "official_url": "https://movies.kadokawa.co.jp/normalmovie/"
-        },
-        {
           "title": "映画ちいかわ　人魚の島のひみつ",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "15:10",
-                    "end": "17:00"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "15:10",
@@ -6894,17 +5940,71 @@
           "official_url": "https://chiikawa.toho-movie.jp"
         },
         {
+          "title": "NORMAL ノーマル",
+          "schedules": [
+            {
+              "format": "字幕",
+              "dates": {
+                "2026-12-28": [
+                  {
+                    "start": "09:00",
+                    "end": "10:40"
+                  }
+                ],
+                "2026-12-29": [
+                  {
+                    "start": "09:00",
+                    "end": "10:40"
+                  }
+                ],
+                "2026-12-30": [
+                  {
+                    "start": "09:00",
+                    "end": "10:40"
+                  }
+                ],
+                "2026-12-31": [
+                  {
+                    "start": "09:00",
+                    "end": "10:40"
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "https://eiga.com/movie/106060/",
+          "official_url": "https://movies.kadokawa.co.jp/normalmovie/"
+        },
+        {
+          "title": "薔薇の鎖",
+          "schedules": [
+            {
+              "format": "2D",
+              "dates": {
+                "2026-12-26": [
+                  {
+                    "start": "09:05",
+                    "end": "10:40"
+                  }
+                ],
+                "2026-12-27": [
+                  {
+                    "start": "09:05",
+                    "end": "10:40"
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "https://eiga.com/movie/106459/",
+          "official_url": "https://www.nakachikapictures.com/baranokusari/"
+        },
+        {
           "title": "魔法使いの夜",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "17:25",
-                    "end": "19:45"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "17:25",
@@ -6953,12 +6053,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:20",
-                    "end": "12:10"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:20",
@@ -7000,6 +6094,42 @@
           ],
           "eigacom_url": "https://eiga.com/movie/77186/",
           "official_url": ""
+        },
+        {
+          "title": "『からぴちパラダイス ARENA TOUR 2026 ～シンフォニーエクスプレス～』 北九州メッセDAY2公演 ライブビューイング",
+          "schedules": [
+            {
+              "format": "2D",
+              "dates": {
+                "2026-12-27": [
+                  {
+                    "start": "14:00",
+                    "end": "18:00"
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "",
+          "official_url": ""
+        },
+        {
+          "title": "『BTS WORLD TOUR 'ARIRANG' IN JAKARTA』ライブビューイング",
+          "schedules": [
+            {
+              "format": "2D",
+              "dates": {
+                "2026-12-30": [
+                  {
+                    "start": "14:00",
+                    "end": "17:15"
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "",
+          "official_url": ""
         }
       ]
     },
@@ -7013,32 +6143,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:10",
-                    "end": "11:55",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "12:20",
-                    "end": "15:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "15:30",
-                    "end": "18:15",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "16:55",
-                    "end": "19:40",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:00",
-                    "end": "22:45"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:10",
@@ -7202,32 +6306,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:40",
-                    "end": "11:55",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "12:15",
-                    "end": "14:30",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:50",
-                    "end": "17:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:50",
-                    "end": "20:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:00",
-                    "end": "22:15"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:40",
@@ -7386,17 +6464,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:15",
-                    "end": "11:25",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:25",
-                    "end": "19:35"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:15",
@@ -7468,22 +6535,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:50",
-                    "end": "14:00",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:25",
-                    "end": "16:35",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:00",
-                    "end": "22:10"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:50",
@@ -7587,12 +6638,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "18:05",
-                    "end": "19:45"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "18:05",
@@ -7641,17 +6686,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:00",
-                    "end": "10:40",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "16:00",
-                    "end": "17:40"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:00",
@@ -7710,22 +6744,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:00",
-                    "end": "11:40",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "13:05",
-                    "end": "15:45",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:00",
-                    "end": "19:40"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:00",
@@ -7812,22 +6830,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:55",
-                    "end": "14:35",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "15:00",
-                    "end": "17:40",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:15",
-                    "end": "22:55"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:55",
@@ -7931,37 +6933,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:15",
-                    "end": "11:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "12:15",
-                    "end": "14:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:00",
-                    "end": "16:35",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "15:15",
-                    "end": "17:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:15",
-                    "end": "19:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:10",
-                    "end": "22:45"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:15",
@@ -8155,17 +7126,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:00",
-                    "end": "11:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "15:30",
-                    "end": "17:35"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:00",
@@ -8251,22 +7211,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "12:00",
-                    "end": "14:40",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:45",
-                    "end": "20:25",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:00",
-                    "end": "22:40"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "12:00",
@@ -8370,32 +7314,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:20",
-                    "end": "11:30",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "12:05",
-                    "end": "14:15",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:40",
-                    "end": "16:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:10",
-                    "end": "20:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:40",
-                    "end": "22:50"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:20",
@@ -8563,17 +7481,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "15:00",
-                    "end": "17:25",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:20",
-                    "end": "22:45"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "15:00",
@@ -8642,22 +7549,35 @@
           "official_url": "https://godzilla-minuszero.toho-movie.jp/"
         },
         {
+          "title": "お姉ちゃんの翠くん",
+          "schedules": [
+            {
+              "format": "2D",
+              "dates": {
+                "2026-12-26": [
+                  {
+                    "start": "20:20",
+                    "end": "22:20"
+                  }
+                ],
+                "2026-12-27": [
+                  {
+                    "start": "20:20",
+                    "end": "22:20"
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "https://eiga.com/movie/106273/",
+          "official_url": "https://movies.shochiku.co.jp/midorikun-movie/"
+        },
+        {
           "title": "ビリーと魔法のはじまり",
           "schedules": [
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:20",
-                    "end": "11:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "11:40",
-                    "end": "13:40"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:20",
@@ -8721,47 +7641,11 @@
           "official_url": "https://www.disney.co.jp/movie/billie"
         },
         {
-          "title": "お姉ちゃんの翠くん",
-          "schedules": [
-            {
-              "format": "2D",
-              "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "20:20",
-                    "end": "22:20"
-                  }
-                ],
-                "2026-12-26": [
-                  {
-                    "start": "20:20",
-                    "end": "22:20"
-                  }
-                ],
-                "2026-12-27": [
-                  {
-                    "start": "20:20",
-                    "end": "22:20"
-                  }
-                ]
-              }
-            }
-          ],
-          "eigacom_url": "https://eiga.com/movie/106273/",
-          "official_url": "https://movies.shochiku.co.jp/midorikun-movie/"
-        },
-        {
           "title": "ママがもうこの世界にいなくても　私の命の日記",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "17:55",
-                    "end": "20:05"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "17:55",
@@ -8834,12 +7718,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "10:55",
-                    "end": "12:45"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "10:55",
@@ -8888,12 +7766,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "20:40",
-                    "end": "23:00"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "20:40",
@@ -8966,12 +7838,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:00",
-                    "end": "11:45"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:00",
@@ -9020,12 +7886,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "18:35",
-                    "end": "19:40"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "18:35",
@@ -9074,32 +7934,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:30",
-                    "end": "11:10",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "11:35",
-                    "end": "14:15",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:40",
-                    "end": "17:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "16:50",
-                    "end": "19:30",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:20",
-                    "end": "23:00"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:30",
@@ -9263,32 +8097,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:20",
-                    "end": "10:35",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "10:55",
-                    "end": "13:10",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "15:30",
-                    "end": "17:45",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:05",
-                    "end": "20:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:40",
-                    "end": "22:55"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:20",
@@ -9452,12 +8260,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:30",
-                    "end": "10:40"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:30",
@@ -9499,17 +8301,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "13:30",
-                    "end": "15:40",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:40",
-                    "end": "22:50"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "13:30",
@@ -9576,17 +8367,6 @@
             {
               "format": "4D3D吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:00",
-                    "end": "11:10",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:35",
-                    "end": "16:45"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:00",
@@ -9658,17 +8438,6 @@
             {
               "format": "Dolby Atmos字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:45",
-                    "end": "13:55",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:25",
-                    "end": "19:35"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:45",
@@ -9747,22 +8516,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:30",
-                    "end": "10:10",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "16:05",
-                    "end": "17:45",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:00",
-                    "end": "21:40"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:30",
@@ -9866,12 +8619,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "17:30",
-                    "end": "20:10"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "17:30",
@@ -9913,17 +8660,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "10:40",
-                    "end": "13:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:20",
-                    "end": "17:00"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "10:40",
@@ -9995,17 +8731,6 @@
             {
               "format": "4D吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:30",
-                    "end": "14:10",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:20",
-                    "end": "23:00"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:30",
@@ -10072,17 +8797,6 @@
             {
               "format": "Dolby Atmos字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:40",
-                    "end": "11:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:00",
-                    "end": "22:40"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:40",
@@ -10156,37 +8870,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:50",
-                    "end": "11:25",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "11:50",
-                    "end": "14:25",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "13:45",
-                    "end": "16:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:40",
-                    "end": "17:15",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:50",
-                    "end": "20:25",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:20",
-                    "end": "22:55"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:50",
@@ -10380,17 +9063,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:20",
-                    "end": "10:25",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "11:00",
-                    "end": "13:05"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:20",
@@ -10469,12 +9141,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "14:30",
-                    "end": "17:10"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "14:30",
@@ -10516,12 +9182,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:40",
-                    "end": "11:20"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:40",
@@ -10563,12 +9223,6 @@
             {
               "format": "4D吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "17:10",
-                    "end": "19:50"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "17:10",
@@ -10617,32 +9271,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:00",
-                    "end": "11:10",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "11:40",
-                    "end": "13:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:50",
-                    "end": "17:00",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:10",
-                    "end": "20:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:50",
-                    "end": "23:00"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:00",
@@ -10801,27 +9429,41 @@
           "official_url": "https://kusuriyanohitorigoto.jp/movie/"
         },
         {
+          "title": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）",
+          "schedules": [
+            {
+              "format": "2D",
+              "dates": {
+                "2026-12-26": [
+                  {
+                    "start": "18:20",
+                    "end": "20:10"
+                  }
+                ],
+                "2026-12-28": [
+                  {
+                    "start": "18:20",
+                    "end": "20:10"
+                  }
+                ],
+                "2026-12-31": [
+                  {
+                    "start": "18:20",
+                    "end": "20:10"
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "https://eiga.com/movie/106190/",
+          "official_url": "https://www.votoms-gh.com/"
+        },
+        {
           "title": "ゴジラ－0.0",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:45",
-                    "end": "14:10",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:30",
-                    "end": "19:55",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:30",
-                    "end": "22:55"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:45",
@@ -10905,40 +9547,28 @@
           "official_url": "https://godzilla-minuszero.toho-movie.jp/"
         },
         {
-          "title": "装甲騎兵ボトムズ　灰色の魔女（ヘクセ）",
+          "title": "お姉ちゃんの翠くん",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "18:20",
-                    "end": "20:10"
-                  }
-                ],
                 "2026-12-26": [
                   {
-                    "start": "18:20",
-                    "end": "20:10"
-                  }
-                ],
-                "2026-12-28": [
-                  {
-                    "start": "18:20",
-                    "end": "20:10"
+                    "start": "18:00",
+                    "end": "20:05"
                   }
                 ],
                 "2026-12-31": [
                   {
-                    "start": "18:20",
-                    "end": "20:10"
+                    "start": "18:00",
+                    "end": "20:05"
                   }
                 ]
               }
             }
           ],
-          "eigacom_url": "https://eiga.com/movie/106190/",
-          "official_url": "https://www.votoms-gh.com/"
+          "eigacom_url": "https://eiga.com/movie/106273/",
+          "official_url": "https://movies.shochiku.co.jp/midorikun-movie/"
         },
         {
           "title": "ビリーと魔法のはじまり",
@@ -10946,17 +9576,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "10:45",
-                    "end": "12:45",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "13:05",
-                    "end": "15:05"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "10:45",
@@ -11030,47 +9649,11 @@
           "official_url": "https://www.disney.co.jp/movie/billie"
         },
         {
-          "title": "お姉ちゃんの翠くん",
-          "schedules": [
-            {
-              "format": "2D",
-              "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "18:00",
-                    "end": "20:05"
-                  }
-                ],
-                "2026-12-26": [
-                  {
-                    "start": "18:00",
-                    "end": "20:05"
-                  }
-                ],
-                "2026-12-31": [
-                  {
-                    "start": "18:00",
-                    "end": "20:05"
-                  }
-                ]
-              }
-            }
-          ],
-          "eigacom_url": "https://eiga.com/movie/106273/",
-          "official_url": "https://movies.shochiku.co.jp/midorikun-movie/"
-        },
-        {
           "title": "ママがもうこの世界にいなくても　私の命の日記",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "20:30",
-                    "end": "22:40"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "20:30",
@@ -11149,12 +9732,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "13:30",
-                    "end": "15:15"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "13:30",
@@ -11203,12 +9780,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "15:40",
-                    "end": "18:00"
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "15:40",
@@ -11263,33 +9834,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:35",
-                    "end": "11:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "11:50",
-                    "end": "14:35",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "15:05",
-                    "end": "17:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:20",
-                    "end": "21:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:35",
-                    "end": "23:20",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:35",
@@ -11464,33 +10008,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "09:55",
-                    "end": "12:12",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "12:35",
-                    "end": "14:52",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "15:15",
-                    "end": "17:32",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:55",
-                    "end": "20:12",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "21:30",
-                    "end": "23:47",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "09:55",
@@ -11665,16 +10182,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "16:25",
-                    "end": ""
-                  },
-                  {
-                    "start": "21:35",
-                    "end": ""
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "16:25",
@@ -11740,20 +10247,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:20",
-                    "end": ""
-                  },
-                  {
-                    "start": "13:50",
-                    "end": ""
-                  },
-                  {
-                    "start": "19:00",
-                    "end": ""
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:20",
@@ -11881,18 +10374,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:30",
-                    "end": "10:33",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "13:40",
-                    "end": "15:43",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-28": [
                   {
                     "start": "08:30",
@@ -11960,20 +10441,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:40",
-                    "end": ""
-                  },
-                  {
-                    "start": "14:00",
-                    "end": ""
-                  },
-                  {
-                    "start": "21:35",
-                    "end": ""
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:40",
@@ -12070,23 +10537,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:35",
-                    "end": "14:15",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "16:10",
-                    "end": "18:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:55",
-                    "end": "20:35",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:35",
@@ -12184,23 +10634,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:25",
-                    "end": "11:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:45",
-                    "end": "17:25",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "21:05",
-                    "end": "23:45",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:25",
@@ -12310,33 +10743,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:20",
-                    "end": "10:58",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "11:30",
-                    "end": "14:08",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:40",
-                    "end": "17:18",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:50",
-                    "end": "20:28",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "21:00",
-                    "end": "23:38",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:20",
@@ -12504,13 +10910,6 @@
             {
               "format": "IMAX",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:55",
-                    "end": "14:33",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:55",
@@ -12565,18 +10964,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "13:25",
-                    "end": "15:31",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "21:15",
-                    "end": "23:21",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "13:25",
@@ -12661,12 +11048,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "10:50",
-                    "end": ""
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "10:50",
@@ -12708,20 +11089,6 @@
             {
               "format": "IMAX字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:45",
-                    "end": ""
-                  },
-                  {
-                    "start": "15:00",
-                    "end": ""
-                  },
-                  {
-                    "start": "21:05",
-                    "end": ""
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:45",
@@ -12813,37 +11180,80 @@
           "official_url": "https://dune-movie-3.jp/"
         },
         {
+          "title": "さよなら銀河鉄道999 アンドロメダ終着駅",
+          "schedules": [
+            {
+              "format": "2D",
+              "dates": {
+                "2026-12-26": [
+                  {
+                    "start": "10:55",
+                    "end": "13:15",
+                    "end_estimated": true
+                  },
+                  {
+                    "start": "18:30",
+                    "end": "20:50",
+                    "end_estimated": true
+                  }
+                ],
+                "2026-12-27": [
+                  {
+                    "start": "10:45",
+                    "end": "13:05",
+                    "end_estimated": true
+                  },
+                  {
+                    "start": "18:05",
+                    "end": "20:25",
+                    "end_estimated": true
+                  }
+                ],
+                "2026-12-28": [
+                  {
+                    "start": "10:55",
+                    "end": "13:15",
+                    "end_estimated": true
+                  },
+                  {
+                    "start": "18:30",
+                    "end": "20:50",
+                    "end_estimated": true
+                  }
+                ],
+                "2026-12-29": [
+                  {
+                    "start": "11:30",
+                    "end": "13:50",
+                    "end_estimated": true
+                  }
+                ],
+                "2026-12-30": [
+                  {
+                    "start": "18:35",
+                    "end": "20:55",
+                    "end_estimated": true
+                  }
+                ],
+                "2026-12-31": [
+                  {
+                    "start": "10:55",
+                    "end": "13:15",
+                    "end_estimated": true
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "https://eiga.com/movie/36017/",
+          "official_url": ""
+        },
+        {
           "title": "劇場版　薬屋のひとりごと　亡妃の秘宝",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:30",
-                    "end": ""
-                  },
-                  {
-                    "start": "11:05",
-                    "end": ""
-                  },
-                  {
-                    "start": "13:40",
-                    "end": ""
-                  },
-                  {
-                    "start": "16:15",
-                    "end": ""
-                  },
-                  {
-                    "start": "18:50",
-                    "end": ""
-                  },
-                  {
-                    "start": "21:25",
-                    "end": ""
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:30",
@@ -13007,99 +11417,11 @@
           "official_url": "https://kusuriyanohitorigoto.jp/movie/"
         },
         {
-          "title": "さよなら銀河鉄道999 アンドロメダ終着駅",
-          "schedules": [
-            {
-              "format": "2D",
-              "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "10:55",
-                    "end": "13:15",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:30",
-                    "end": "20:50",
-                    "end_estimated": true
-                  }
-                ],
-                "2026-12-26": [
-                  {
-                    "start": "10:55",
-                    "end": "13:15",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:30",
-                    "end": "20:50",
-                    "end_estimated": true
-                  }
-                ],
-                "2026-12-27": [
-                  {
-                    "start": "10:45",
-                    "end": "13:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:05",
-                    "end": "20:25",
-                    "end_estimated": true
-                  }
-                ],
-                "2026-12-28": [
-                  {
-                    "start": "10:55",
-                    "end": "13:15",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:30",
-                    "end": "20:50",
-                    "end_estimated": true
-                  }
-                ],
-                "2026-12-29": [
-                  {
-                    "start": "11:30",
-                    "end": "13:50",
-                    "end_estimated": true
-                  }
-                ],
-                "2026-12-30": [
-                  {
-                    "start": "18:35",
-                    "end": "20:55",
-                    "end_estimated": true
-                  }
-                ],
-                "2026-12-31": [
-                  {
-                    "start": "10:55",
-                    "end": "13:15",
-                    "end_estimated": true
-                  }
-                ]
-              }
-            }
-          ],
-          "eigacom_url": "https://eiga.com/movie/36017/",
-          "official_url": ""
-        },
-        {
           "title": "ゴジラ－0.0",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "10:55",
-                    "end": "13:20",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "10:55",
@@ -13147,13 +11469,6 @@
             {
               "format": "IMAX",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "18:10",
-                    "end": "20:35",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "18:10",
@@ -13203,18 +11518,65 @@
           "official_url": "https://godzilla-minuszero.toho-movie.jp/"
         },
         {
+          "title": "お姉ちゃんの翠くん",
+          "schedules": [
+            {
+              "format": "2D",
+              "dates": {
+                "2026-12-26": [
+                  {
+                    "start": "08:15",
+                    "end": "10:19",
+                    "end_estimated": true
+                  }
+                ],
+                "2026-12-27": [
+                  {
+                    "start": "18:35",
+                    "end": "20:39",
+                    "end_estimated": true
+                  }
+                ],
+                "2026-12-28": [
+                  {
+                    "start": "08:15",
+                    "end": "10:19",
+                    "end_estimated": true
+                  }
+                ],
+                "2026-12-29": [
+                  {
+                    "start": "13:40",
+                    "end": "15:44",
+                    "end_estimated": true
+                  }
+                ],
+                "2026-12-30": [
+                  {
+                    "start": "08:15",
+                    "end": "10:19",
+                    "end_estimated": true
+                  }
+                ],
+                "2026-12-31": [
+                  {
+                    "start": "08:15",
+                    "end": "10:19",
+                    "end_estimated": true
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "https://eiga.com/movie/106273/",
+          "official_url": "https://movies.shochiku.co.jp/midorikun-movie/"
+        },
+        {
           "title": "ビリーと魔法のはじまり",
           "schedules": [
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "16:05",
-                    "end": "17:56",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:30",
@@ -13279,79 +11641,11 @@
           "official_url": "https://www.disney.co.jp/movie/billie"
         },
         {
-          "title": "お姉ちゃんの翠くん",
-          "schedules": [
-            {
-              "format": "2D",
-              "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:15",
-                    "end": "10:19",
-                    "end_estimated": true
-                  }
-                ],
-                "2026-12-26": [
-                  {
-                    "start": "08:15",
-                    "end": "10:19",
-                    "end_estimated": true
-                  }
-                ],
-                "2026-12-27": [
-                  {
-                    "start": "18:35",
-                    "end": "20:39",
-                    "end_estimated": true
-                  }
-                ],
-                "2026-12-28": [
-                  {
-                    "start": "08:15",
-                    "end": "10:19",
-                    "end_estimated": true
-                  }
-                ],
-                "2026-12-29": [
-                  {
-                    "start": "13:40",
-                    "end": "15:44",
-                    "end_estimated": true
-                  }
-                ],
-                "2026-12-30": [
-                  {
-                    "start": "08:15",
-                    "end": "10:19",
-                    "end_estimated": true
-                  }
-                ],
-                "2026-12-31": [
-                  {
-                    "start": "08:15",
-                    "end": "10:19",
-                    "end_estimated": true
-                  }
-                ]
-              }
-            }
-          ],
-          "eigacom_url": "https://eiga.com/movie/106273/",
-          "official_url": "https://movies.shochiku.co.jp/midorikun-movie/"
-        },
-        {
           "title": "ママがもうこの世界にいなくても　私の命の日記",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "10:45",
-                    "end": "12:59",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "10:45",
@@ -13385,13 +11679,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "19:15",
-                    "end": "21:04",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "19:15",
@@ -13451,13 +11738,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "21:15",
-                    "end": "23:35",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "21:15",
@@ -13507,53 +11787,11 @@
           "official_url": "https://mahoyo-movie.com/"
         },
         {
-          "title": "青春ブタ野郎はディアフレンドの夢を見ない",
-          "schedules": [
-            {
-              "format": "2D",
-              "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "15:55",
-                    "end": ""
-                  }
-                ],
-                "2026-12-26": [
-                  {
-                    "start": "15:55",
-                    "end": ""
-                  }
-                ],
-                "2026-12-30": [
-                  {
-                    "start": "15:55",
-                    "end": ""
-                  }
-                ],
-                "2026-12-31": [
-                  {
-                    "start": "15:55",
-                    "end": ""
-                  }
-                ]
-              }
-            }
-          ],
-          "eigacom_url": "https://eiga.com/movie/104715/",
-          "official_url": "https://ao-buta.com/"
-        },
-        {
           "title": "楽園追放　心のレゾナンス",
           "schedules": [
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "18:30",
-                    "end": ""
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "18:30",
@@ -13579,18 +11817,41 @@
           "official_url": "https://rakuen-tsuiho-r.com"
         },
         {
+          "title": "青春ブタ野郎はディアフレンドの夢を見ない",
+          "schedules": [
+            {
+              "format": "2D",
+              "dates": {
+                "2026-12-26": [
+                  {
+                    "start": "15:55",
+                    "end": ""
+                  }
+                ],
+                "2026-12-30": [
+                  {
+                    "start": "15:55",
+                    "end": ""
+                  }
+                ],
+                "2026-12-31": [
+                  {
+                    "start": "15:55",
+                    "end": ""
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "https://eiga.com/movie/104715/",
+          "official_url": "https://ao-buta.com/"
+        },
+        {
           "title": "ラブル＆クルー IN シアター 2026",
           "schedules": [
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:25",
-                    "end": "09:30",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:25",
@@ -13640,6 +11901,24 @@
           "official_url": "https://pawpatrol.jp/rubble-crew/"
         },
         {
+          "title": "『からぴちパラダイス ARENA TOUR 2026 ～シンフォニーエクスプレス～』 北九州メッセDAY2公演 ライブビューイング",
+          "schedules": [
+            {
+              "format": "2D",
+              "dates": {
+                "2026-12-27": [
+                  {
+                    "start": "14:00",
+                    "end": ""
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "",
+          "official_url": ""
+        },
+        {
           "title": "『ガールズ＆パンツァー 最終章』第1話～第5話 Re：一挙上映",
           "schedules": [
             {
@@ -13648,6 +11927,42 @@
                 "2026-12-29": [
                   {
                     "start": "18:00",
+                    "end": ""
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "",
+          "official_url": ""
+        },
+        {
+          "title": "にじさんじ学院24時 最強クラス決定戦 IN 体育祭 ライブビューイング",
+          "schedules": [
+            {
+              "format": "2D",
+              "dates": {
+                "2026-12-31": [
+                  {
+                    "start": "20:00",
+                    "end": ""
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "",
+          "official_url": ""
+        },
+        {
+          "title": "『BTS WORLD TOUR 'ARIRANG' IN JAKARTA』ライブビューイング",
+          "schedules": [
+            {
+              "format": "2D",
+              "dates": {
+                "2026-12-30": [
+                  {
+                    "start": "14:00",
                     "end": ""
                   }
                 ]
@@ -13669,33 +11984,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:20",
-                    "end": "11:05",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "11:35",
-                    "end": "14:20",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:50",
-                    "end": "17:35",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:05",
-                    "end": "20:50",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:45",
-                    "end": "23:30",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:20",
@@ -13870,23 +12158,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:35",
-                    "end": "10:52",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "15:50",
-                    "end": "18:07",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "21:20",
-                    "end": "23:37",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:35",
@@ -14001,16 +12272,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:15",
-                    "end": ""
-                  },
-                  {
-                    "start": "19:20",
-                    "end": ""
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:15",
@@ -14063,18 +12324,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:30",
-                    "end": "14:10",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "17:45",
-                    "end": "20:25",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:30",
@@ -14152,23 +12401,6 @@
             {
               "format": "Dolby Atmos字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:20",
-                    "end": "11:00",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:35",
-                    "end": "17:15",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "20:50",
-                    "end": "23:30",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:20",
@@ -14273,38 +12505,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:45",
-                    "end": "11:23",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "11:50",
-                    "end": "14:28",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "14:55",
-                    "end": "17:33",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "16:15",
-                    "end": "18:53",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "18:00",
-                    "end": "20:38",
-                    "end_estimated": true
-                  },
-                  {
-                    "start": "21:05",
-                    "end": "23:43",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:45",
@@ -14479,16 +12679,6 @@
             {
               "format": "字幕",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:25",
-                    "end": ""
-                  },
-                  {
-                    "start": "20:35",
-                    "end": ""
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:25",
@@ -14550,12 +12740,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "17:25",
-                    "end": ""
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "17:25",
@@ -14615,24 +12799,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "08:30",
-                    "end": ""
-                  },
-                  {
-                    "start": "11:05",
-                    "end": ""
-                  },
-                  {
-                    "start": "13:40",
-                    "end": ""
-                  },
-                  {
-                    "start": "21:30",
-                    "end": ""
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "08:30",
@@ -14753,13 +12919,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "11:45",
-                    "end": "14:10",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "11:45",
@@ -14814,13 +12973,6 @@
             {
               "format": "吹替",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "13:25",
-                    "end": "15:16",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "13:25",
@@ -14880,13 +13032,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "18:30",
-                    "end": "20:19",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "18:30",
@@ -14941,13 +13086,6 @@
             {
               "format": "2D",
               "dates": {
-                "2026-12-25": [
-                  {
-                    "start": "14:40",
-                    "end": "17:00",
-                    "end_estimated": true
-                  }
-                ],
                 "2026-12-26": [
                   {
                     "start": "14:40",
@@ -14992,14 +13130,27 @@
           ],
           "eigacom_url": "",
           "official_url": ""
+        },
+        {
+          "title": "ライブビューイング ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～",
+          "schedules": [
+            {
+              "format": "2D",
+              "dates": {
+                "2026-12-27": [
+                  {
+                    "start": "18:00",
+                    "end": ""
+                  }
+                ]
+              }
+            }
+          ],
+          "eigacom_url": "",
+          "official_url": ""
         }
       ]
     }
   },
-  "upcoming": [
-    {
-      "title": "ザ・キングズ・トラスト　未来を拓く支援",
-      "release_date": "2026-12-26"
-    }
-  ]
+  "upcoming": []
 }
