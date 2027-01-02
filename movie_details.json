@@ -662,48 +662,6 @@
     "copyright": "(C)創通・サンライズ",
     "runtime_minutes": 93
   },
-  "賢き川": {
-    "official_url": "https://kashikoki-kawa.com",
-    "eigacom_url": "https://eiga.com/movie/107005/",
-    "poster_url": "https://media.eiga.com/images/movie/107005/photo/cc2b629a83eb3505/640.jpg",
-    "release_date": "2027-01-02",
-    "release_date_formatted": "01月02日(土) 公開",
-    "director": "村上浩康",
-    "cast": [
-      "中本賢"
-    ],
-    "description": "俳優・中本賢がライフワークとして実施している多摩川での自然体験学習「ガサガサ探検隊」の活動を追ったドキュメンタリー。かつては汚染され、生き物も姿を消してしまっていた多摩川。「釣りバカ日誌」の太田八郎役などで知られるベテラン俳優の中本賢は、そんな多摩川が下水道の整備とともに劇的な回復を果たす様子を40年にわたり見つめ続けてきた。1980年代前半、生活排水が流れ込む多摩川の劣悪な環境下で懸命に生き抜く魚たちに出会い、生命の強さに惹かれた彼は、俳優業のかたわら多摩川に通い詰め、生き物の調査や研究を独自におこないながら、多摩川の復活の道のりを見守ってきた。中本は地域の子どもたちにもその価値を知ってもらおうと、小学生への自然体験学習「ガサガサ探検隊」を始める。子どもたちは中本の豪快でユーモアあふれる学びに目を輝かせ、その笑顔は親や教師たちにも広がっていく。監督は「東京干潟」「蟹の惑星」「たまねこ、たまびと」など、多摩川に集う生き物や人々を題材にドキュメンタリー作品を撮り続けてきた村上浩康。",
-    "copyright": "©EIGA no MURA",
-    "runtime_minutes": 96
-  },
-  "女たちのミュニシパリズム": {
-    "official_url": "https://onnatachinomu.com/",
-    "eigacom_url": "https://eiga.com/movie/107263/",
-    "poster_url": "https://media.eiga.com/images/movie/107263/photo/2606604f76aebb5c/640.jpg",
-    "release_date": "2027-01-02",
-    "release_date_formatted": "01月02日(土) 公開",
-    "director": "ペヤンヌマキ",
-    "cast": [
-      "あだちさち",
-      "金繁典子",
-      "栗林美知子"
-    ],
-    "description": "「映画 ◯月◯日、区長になる女。」のペヤンヌマキ監督が、全国各地で実施された同作の上映会を通して出会った女性たちの姿をとらえたドキュメンタリー。2022年の杉並区長選挙で現職を破った岸本聡子と住民たちの草の根選挙活動を密着取材した「映画 ◯月◯日、区長になる女。」は、劇場公開を終えた後も上映を希望する声が後を絶たず、全国各地200カ所以上で自主上映会が開催された。その主催者のほとんどが、映画の上映を通して自分のまちから社会を変えようと行動する女性たちだった。北海道・斜里町、愛媛・愛南町、宮城・南三陸町、長野・安曇野市、長崎・新上五島町、東京・杉並区で取材をおこない、それぞれの地域で生きづらさや現実と理想のギャップを抱きながらも模索を続ける女性たちの姿を映し出す。主題歌は前作に引き続き、杉並区民が作った応援歌を、上田ケンジと小泉今日子によるユニット「黒猫同盟」がカバーした楽曲を起用。タイトルの「ミュニシパリズム」は、地方自治体を意味する「municipality」を語源とする言葉で、選挙にとどまらず市民が地域政治に直接参加して住民自治を目指す考え方を指す。",
-    "copyright": "©2027 女たちのミュニシパリズム 製作委員会",
-    "runtime_minutes": 90
-  },
-  "ニッポンの、みせものやさん": {
-    "official_url": "",
-    "eigacom_url": "https://eiga.com/movie/77375/",
-    "poster_url": "https://media.eiga.com/images/movie/77375/photo/f47a92f49dba228e/640.jpg",
-    "release_date": "2027-01-02",
-    "release_date_formatted": "01月02日(土) 公開",
-    "director": "奥谷洋一郎",
-    "cast": [],
-    "description": "最盛期には数百件を数えたものの、現在では一軒しかないといわれる見世物小屋一座の生活と歴史を追ったドキュメンタリー。江戸後期には全国で300軒あったとされる見世物小屋は、時代とともに数を減らし、2010年以降も営業しているのは、新宿花園神社の酉の市に出る見世物小屋で知られる「大寅興行社」のみ。旅から旅へとまわり、日常生活も一緒に過ごす大寅興行社一座の失われつつある暮らしや人情を見つめる。",
-    "copyright": "(C)2012 Yoichiro Okutani All Rights Reserved.",
-    "runtime_minutes": 90
-  },
   "FACELESS フェイスレス": {
     "official_url": "https://www.netflix.com/title/81906584",
     "eigacom_url": "https://eiga.com/movie/107674/",
@@ -1899,12 +1857,12 @@
     "official_url": "",
     "eigacom_url": "https://eiga.com/movie/107676/",
     "poster_url": "",
-    "release_date": "2027-01-22",
-    "release_date_formatted": "01月22日(金) 公開",
+    "release_date": "2026-12-25",
+    "release_date_formatted": "12月25日(金) 公開",
     "director": "",
     "cast": [],
     "description": "Netflixで2027年1月22日から配信。",
-    "copyright": "「蜘蛛女のキス」(C) 2026 ROADSIDE ATTRACTIONS LLC. ALL RIGHTS RESERVED",
+    "copyright": "「デューン　砂の惑星 PART3」© 2026 Warner Bros. Entertainment Inc. and Legendary. All rights reserved.",
     "runtime_minutes": null
   },
   "ノルドコレアの恋": {
